@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="32dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="添加新任务"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#2D3436"
+        android:layout_marginBottom="32dp" />
+
+    <EditText
+        android:id="@+id/et_task_title"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:hint="任务名称 (例如：背单词)"
+        android:inputType="text"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:background="@drawable/bg_input"
+        android:layout_marginBottom="16dp"
+        android:textColor="#2D3436" />
+
+    <EditText
+        android:id="@+id/et_task_duration"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:hint="专注时长 (分钟)"
+        android:inputType="number"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:background="@drawable/bg_input"
+        android:layout_marginBottom="32dp"
+        android:textColor="#2D3436" />
+
+    <Button
+        android:id="@+id/btn_save_task"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:text="保 存 任 务"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/bg_btn_primary" />
+
+</LinearLayout>
